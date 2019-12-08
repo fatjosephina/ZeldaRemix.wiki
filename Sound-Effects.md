@@ -1,0 +1,7 @@
+# Sound Effect Sources
+* Background Music: 
+* Sword Swipe Sound: [Link](https://freesound.org/people/InspectorJ/sounds/394448/)
+* Hit Sound: [Link](https://freesound.org/people/Caitlin_100/sounds/398404/)
+* Unlock Gate Sound: [Link](https://freesound.org/people/2887679652/sounds/171755/)
+* Win Sound: [Link](https://freesound.org/people/jayfrosting/sounds/333404/)
+* Lose Sound: [Link](https://freesound.org/people/dr_skitz/sounds/353925/)
